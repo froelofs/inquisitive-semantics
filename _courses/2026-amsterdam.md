@@ -144,7 +144,7 @@ schedule: >
       <td> 
         Comparison with other frameworks 
         
-        <!-- (<a href="https://amsuni-my.sharepoint.com/:b:/g/personal/f_roelofsen_uva_nl/EXL2m7RSKFFEmwUwNKxcyHwBsBuFj1i3P_J0d-dzr5aiDw?e=KWChpZ">slides</a>) -->
+        (<a href="https://amsuni-my.sharepoint.com/:b:/g/personal/f_roelofsen_uva_nl/IQAMk9M64PTmTI7mC_kV_GASAUbgzR-2fcyG1GD89aa5I4k?e=amzggT">slides</a>)
 
         <br>
             Exercises: 9.2, 9.3
