@@ -192,7 +192,7 @@ schedule: >
       <td> 
         Polar questions in NGT: a production study 
         
-        <!-- (<a href="">slides</a>)-->
+        (<a href="https://amsuni-my.sharepoint.com/:p:/g/personal/f_roelofsen_uva_nl/IQBVkQaUUUjiRoo8uwb8GzhwAcmIe_ZKpv6Vrqkngv5Ri88?e=CMYuOK">slides</a>)
 
         
       </td>
@@ -208,7 +208,7 @@ schedule: >
       <td> 
         Polar questions in NGT: corpus study and comprehension study 
         
-        <!-- (<a href="">slides</a>)-->
+        (<a href="https://amsuni-my.sharepoint.com/:p:/g/personal/f_roelofsen_uva_nl/IQBYi9ZWi6J_SbiUDS3SyYqoAXJhz2zwQXsIhPtU7VmP0AA?e=6lXtZA">slides</a>)
 
         <br>
             <b>Office hour before class.</b>
